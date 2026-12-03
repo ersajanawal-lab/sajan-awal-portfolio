@@ -11,3 +11,24 @@
 .article .article-cover p{margin:0 0 4px;font-size:.75rem}
 .article .article-cover strong{display:block;font-size:clamp(1.35rem,2.4vw,1.7rem);line-height:1.25;margin:0 0 4px}
 .article .article-cover span{font-size:.92rem}
+
+/* One-line project details */
+.metadata{flex-wrap:nowrap;gap:6px;font-size:.74rem;align-items:center}
+.metadata div{display:flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--surface);border-radius:20px;padding:4px 9px;white-space:nowrap}
+.metadata div>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.metadata div[class^="m-"]::before{content:"";flex:none;width:13px;height:13px;background:var(--blue);-webkit-mask:var(--icon) center/contain no-repeat;mask:var(--icon) center/contain no-repeat}
+.metadata div svg{width:13px;height:13px}
+.m-type{--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z'/%3E%3C/svg%3E")}
+.m-status{--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3a9 9 0 1 0 .1 0M8 12l3 3 5-6'/%3E%3C/svg%3E")}
+.m-focus{--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3a9 9 0 1 0 .1 0M12 9a3 3 0 1 0 .1 0'/%3E%3C/svg%3E")}
+.m-author{--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4a4 4 0 1 0 .1 0M4 21c1-5 4-7 8-7s7 2 8 7'/%3E%3C/svg%3E")}
+.m-date{--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 5h16v16H4zM4 10h16M8 3v4M16 3v4'/%3E%3C/svg%3E")}
+.m-topics{--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3h8l10 10-8 8L3 11zM8 8h.1'/%3E%3C/svg%3E")}
+.posts.grid .metadata{flex-wrap:wrap}
+@media(max-width:1100px){.metadata{flex-wrap:wrap}.metadata div{white-space:normal}}
+/* Illustrated project covers */
+.cover{aspect-ratio:auto;justify-content:flex-start;gap:6px;padding:0 14px 14px;overflow:hidden}
+.cover img{display:block;width:calc(100% + 28px);max-width:none;height:auto;aspect-ratio:16/10;object-fit:cover;margin:0 -14px 6px;border-bottom:4px solid var(--gold)}
+.cover strong{font-size:1.2rem}
+.article .article-cover.has-art{background:url(../images/covers/dharahara-tower.svg) right center/auto 100% no-repeat,linear-gradient(120deg,#17324d,#26313c 65%,#414b55);padding-right:180px;min-height:125px}
+@media(max-width:600px){.article .article-cover.has-art{background:linear-gradient(120deg,#17324d,#26313c 65%,#414b55);padding-right:22px}}
