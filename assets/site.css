@@ -32,3 +32,4 @@
 .cover strong{font-size:1.2rem}
 .article .article-cover.has-art{background:url(../images/covers/dharahara-tower.svg) right center/auto 100% no-repeat,linear-gradient(120deg,#17324d,#26313c 65%,#414b55);padding-right:180px;min-height:125px}
 @media(max-width:600px){.article .article-cover.has-art{background:linear-gradient(120deg,#17324d,#26313c 65%,#414b55);padding-right:22px}}
+.cover img.shot{object-position:top;background:#fff}
