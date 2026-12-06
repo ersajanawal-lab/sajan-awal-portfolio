@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Project portfolio of Sajan Awal: BIM models, planning schedules, cost and progress dashboards.">
+  <title>Portfolio | Sajan Awal</title>
+  <script src="assets/site.js"></script>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="container">
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="brand" href="index.html">Sajan Awal</a>
+        <ul class="navlinks">
+          <li><a href="index.html">About</a></li>
+          <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="engisaan-studio.html">Studio</a></li>
+          <li><a href="civil-engineer-diary.html">Diary</a></li>
+          <li>
+            <div class="theme-switch" role="group" aria-label="Colour theme" hidden>
+              <button type="button" data-theme-choice="light" aria-pressed="false">Light</button>
+              <button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container layout listing">
+    <div class="main-column">
+      <div class="banner">
+        <p class="eyebrow">Project portfolio</p>
+        <h1>Models, schedules and project controls</h1>
+        <p>Selected work in BIM, planning, cost and progress reporting.</p>
+        <div class="filters" role="group" aria-label="Filter portfolio items" data-enhanced hidden>
+          <button type="button" data-category="all" aria-pressed="true">All</button>
+          <button type="button" data-category="dashboard" aria-pressed="false">Dashboards</button>
+          <button type="button" data-category="bim" aria-pressed="false">BIM</button>
+          <button type="button" data-category="planning" aria-pressed="false">Planning</button>
+          <button type="button" data-category="cost" aria-pressed="false">Cost</button>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="views" role="group" aria-label="Portfolio layout" data-enhanced hidden>
+          <button type="button" data-view="list" aria-pressed="true">List</button>
+          <button type="button" data-view="grid" aria-pressed="false">Grid</button>
+        </div>
+        <span class="result-count" data-count role="status" aria-live="polite">Showing 3 of 3 portfolio items</span>
+      </div>
+
+      <section id="work" class="posts" data-collection="portfolio items" aria-label="Portfolio items">
+        <article class="post" data-item data-categories="bim">
+          <div class="cover" aria-hidden="true"><img src="images/covers/bim-model.svg" alt="" width="320" height="200"><span>BIM Model</span><strong>Revit<br>3D Model</strong><small>Dharmashala · BIM</small></div>
+          <div>
+            <h2>Dharmashala: Revit 3D Model</h2>
+            <div class="metadata">
+              <div class="m-type" title="Software"><span>Software</span><strong>Revit</strong></div>
+              <div class="m-status" title="Status"><span>Status</span><strong>In preparation</strong></div>
+              <div class="m-focus" title="Focus"><span>Focus</span><strong>3D modelling</strong></div>
+            </div>
+            <p class="excerpt">A 3D model of the Dharmashala project developed from 2D drawings.</p>
+            <p class="meta">To be added: 3D views, plans and sections, and a walkthrough.</p>
+          </div>
+        </article>
+        <article class="post" data-item data-categories="planning">
+          <div class="cover" aria-hidden="true"><img src="images/covers/schedule.svg" alt="" width="320" height="200"><span>Planning</span><strong>Schedule &amp;<br>Lookahead</strong><small>Planning · Scheduling</small></div>
+          <div>
+            <h2>Construction Schedule and Lookahead</h2>
+            <div class="metadata">
+              <div class="m-type" title="Software"><span>Software</span><strong>Primavera P6 · MS Project</strong></div>
+              <div class="m-status" title="Status"><span>Status</span><strong>In preparation</strong></div>
+              <div class="m-focus" title="Focus"><span>Focus</span><strong>Critical path</strong></div>
+            </div>
+            <p class="excerpt">A planning sample covering WBS, baseline, critical path and short-term lookahead.</p>
+            <p class="meta">To be added: WBS, Gantt chart extracts and a three-week lookahead.</p>
+          </div>
+        </article>
+        <article class="post" data-item data-categories="dashboard cost">
+          <div class="cover" aria-hidden="true"><img src="images/covers/dashboard.svg" alt="" width="320" height="200"><span>Project Controls</span><strong>Progress &amp;<br>Cost</strong><small>Dashboard · Cost</small></div>
+          <div>
+            <h2>Progress and Cost Dashboard</h2>
+            <div class="metadata">
+              <div class="m-type" title="Software"><span>Software</span><strong>Excel · Power BI</strong></div>
+              <div class="m-status" title="Status"><span>Status</span><strong>In preparation</strong></div>
+              <div class="m-focus" title="Focus"><span>Focus</span><strong>Earned value</strong></div>
+            </div>
+            <p class="excerpt">A project controls sample bringing progress and cost information into one view.</p>
+            <p class="meta">To be added: S-curve, SPI and CPI, and a cost variance summary.</p>
+          </div>
+        </article>
+        <p data-empty hidden>No portfolio items match your search. Try another word or choose All.</p>
+      </section>
+    </div>
+
+    <aside class="sidebar" aria-label="Search and explore">
+      <div class="search-box" data-enhanced hidden>
+        <label for="search">Search portfolio</label>
+        <input id="search" data-search type="search" placeholder="Search portfolio…" autocomplete="off" aria-controls="work">
+      </div>
+      <div class="side-card"><h2>Digital tools</h2><p>Practical tools for site reporting and correspondence.</p><a href="tools.html">Explore Tools</a></div>
+      <div class="side-card"><h2>Design work</h2><p>Residential design and visualisation in EngiSaan Studio.</p><a href="engisaan-studio.html">Visit EngiSaan Studio</a></div>
+      <div class="side-card"><h2>My professional journey</h2><p>Explore my background and project responsibilities.</p><a href="index.html#experience">View experience</a></div>
+    </aside>
+  </main>
+
+  <footer><div class="container">&copy; 2026 Sajan Awal · Portfolio · <a href="index.html">Back to Home</a></div></footer>
+</body>
+</html>
