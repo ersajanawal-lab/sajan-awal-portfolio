@@ -33,3 +33,10 @@
 .article .article-cover.has-art{background:url(../images/covers/dharahara-tower.svg) right center/auto 100% no-repeat,linear-gradient(120deg,#17324d,#26313c 65%,#414b55);padding-right:180px;min-height:125px}
 @media(max-width:600px){.article .article-cover.has-art{background:linear-gradient(120deg,#17324d,#26313c 65%,#414b55);padding-right:22px}}
 .cover img.shot{object-position:top;background:#fff}
+/* Portfolio details kept on one line */
+.metadata.compact{gap:5px;font-size:.72rem}
+.metadata.compact div{padding:4px 8px;gap:4px}
+.metadata.compact div>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.posts:not(.grid) .metadata.compact{flex-wrap:nowrap}
+.posts:not(.grid) .metadata.compact div{white-space:nowrap}
+@media(max-width:1200px){.posts:not(.grid) .metadata.compact{flex-wrap:wrap}}
